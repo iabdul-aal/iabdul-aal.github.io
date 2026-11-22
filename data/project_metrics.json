@@ -20,13 +20,13 @@
         },
         "dataset": {
           "id": "iabdul-aal/NanoPhotoNet-MPM",
-          "downloads": 53,
+          "downloads": 66,
           "likes": 0
         },
-        "downloads": 53,
+        "downloads": 66,
         "likes": 0
       },
-      "score": 198
+      "score": 224
     },
     "pd-design-kit": {
       "stars": 0,
@@ -35,13 +35,13 @@
       "open_issues": 0,
       "pushed_at": "2026-07-01T12:49:24Z",
       "zenodo": {
-        "downloads": 28,
-        "unique_downloads": 25,
-        "views": 114,
-        "unique_views": 94
+        "downloads": 31,
+        "unique_downloads": 28,
+        "views": 122,
+        "unique_views": 102
       },
-      "score": 170
+      "score": 184
     }
   },
-  "fetchedAt": "2026-11-15T14:03:43.070387+00:00"
+  "fetchedAt": "2026-11-22T09:51:31.862668+00:00"
 }
