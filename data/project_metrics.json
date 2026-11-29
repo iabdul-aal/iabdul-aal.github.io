@@ -7,10 +7,10 @@
       "open_issues": 0,
       "pushed_at": "",
       "zenodo": {
-        "downloads": 17,
-        "unique_downloads": 14,
-        "views": 58,
-        "unique_views": 55
+        "downloads": 18,
+        "unique_downloads": 15,
+        "views": 59,
+        "unique_views": 56
       },
       "huggingface": {
         "model": {
@@ -20,13 +20,13 @@
         },
         "dataset": {
           "id": "iabdul-aal/NanoPhotoNet-MPM",
-          "downloads": 66,
+          "downloads": 52,
           "likes": 0
         },
-        "downloads": 66,
+        "downloads": 52,
         "likes": 0
       },
-      "score": 224
+      "score": 199
     },
     "pd-design-kit": {
       "stars": 0,
@@ -37,11 +37,11 @@
       "zenodo": {
         "downloads": 31,
         "unique_downloads": 28,
-        "views": 122,
-        "unique_views": 102
+        "views": 124,
+        "unique_views": 104
       },
-      "score": 184
+      "score": 186
     }
   },
-  "fetchedAt": "2026-11-22T09:51:31.862668+00:00"
+  "fetchedAt": "2026-11-29T10:31:51.987365+00:00"
 }
