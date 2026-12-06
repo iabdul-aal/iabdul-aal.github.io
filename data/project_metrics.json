@@ -20,13 +20,13 @@
         },
         "dataset": {
           "id": "iabdul-aal/NanoPhotoNet-MPM",
-          "downloads": 52,
+          "downloads": 39,
           "likes": 0
         },
-        "downloads": 52,
+        "downloads": 39,
         "likes": 0
       },
-      "score": 199
+      "score": 173
     },
     "pd-design-kit": {
       "stars": 0,
@@ -43,5 +43,5 @@
       "score": 186
     }
   },
-  "fetchedAt": "2026-11-29T10:31:51.987365+00:00"
+  "fetchedAt": "2026-12-06T10:29:55.873779+00:00"
 }
